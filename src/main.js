@@ -133,11 +133,12 @@ document.querySelector('#app').innerHTML = `
 <p id="form-error"></p>
 </form>
 
-      <a
-  href="https://wa.me/5215512345678?text=Hola,%20me%20interesa%20conocer%20sus%20servicios."
+ <a
+href="https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER}?text=Hola,%20me%20interesa%20conocer%20los%20servicios%20de%20DonasLabs."
   target="_blank"
   rel="noopener noreferrer"
   class="primary-button"
+>
 >
   Contactar por WhatsApp →
 </a>
