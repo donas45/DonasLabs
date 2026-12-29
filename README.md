@@ -1,16 +1,18 @@
-# NOVA STUDIO
+# DonasLabs
+
 
 ## Descripción
 
-NOVA STUDIO es una landing page para una agencia
-de desarrollo web y soluciones digitales.
+DonasLabs es una marca de desarrollo de software,
+páginas web y soluciones digitales.
 
-Este proyecto fue desarrollado con el objetivo de
-aprender desarrollo web y construir un portafolio
-profesional.
+Su objetivo es ofrecer soluciones tecnológicas
+personalizadas para emprendedores, profesionales
+y empresas, combinando creatividad, innovación
+y desarrollo tecnológico.
 ## Vista previa
 
-![Vista de NOVA STUDIO](screenshots/desktop.png)
+![Vista de DonasLabs](screenshots/desktop.png)
 
 ## Tecnologías utilizadas
 
@@ -43,13 +45,13 @@ envío de mensajes está pendiente.
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/donas45/nova-studio.git
+git clone https://github.com/donas45/donaslabs.git
 ```
 
 ### 2. Entrar al proyecto
 
 ```bash
-cd nova-studio
+cd Donaslabs
 ```
 
 ### 3. Instalar las dependencias
@@ -65,7 +67,7 @@ npm run dev
 ```## Estructura del proyecto
 
 ```text
-nova-studio/
+DonasLabs/
 ├── public/
 ├── src/
 │   ├── assets/
@@ -84,5 +86,5 @@ nova-studio/
 Desarrollado por Donas.
 
 GitHub: [donas45](https://github.com/donas45)
-## Vista previa
+
 

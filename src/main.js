@@ -3,7 +3,7 @@ import './style.css'
 
 document.querySelector('#app').innerHTML = `
   <header class="navbar">
-    <a href="#" class="logo">NOVA<span>.</span></a>
+    <a href="#" class="logo">Donas<span>Labs.</span>
 
     <nav>
       <a href="#inicio">Inicio</a>
@@ -86,7 +86,7 @@ document.querySelector('#app').innerHTML = `
     <section class="about" id="nosotros">
       <span class="eyebrow">NUESTRA FILOSOFÍA</span>
       <h2>La tecnología debe impulsar tus ideas, no complicarlas.</h2>
-      <p>En NOVA STUDIO combinamos creatividad, estrategia y desarrollo tecnológico para construir soluciones que generan valor.</p>
+      <p> En DonasLabs combinamos creatividad, estrategia y desarrollo tecnológico para construir soluciones que generan valor.</p>
     </section>
 
     <section class="contact" id="contacto">
@@ -143,8 +143,8 @@ document.querySelector('#app').innerHTML = `
 </a>
 
   <footer>
-    <a href="#" class="logo">NOVA<span>.</span></a>
-    <p>© 2026 NOVA STUDIO. Todos los derechos reservados.</p>
+    <a href="#" class="logo">Donas<span>Labs.</span></a>
+    <p>© 2026 DonasLabs. Todos los derechos reservados.</p>
   </footer>
 `
 const contactForm = document.querySelector("#contact-form");
