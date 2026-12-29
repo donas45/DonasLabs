@@ -45,8 +45,7 @@ envío de mensajes está pendiente.
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/donas45/donaslabs.git
-```
+git clonegit remote set-url origin https://github.com/donas45/DonasLabs.git 
 
 ### 2. Entrar al proyecto
 
