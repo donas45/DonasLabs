@@ -41,6 +41,34 @@ El formulario cuenta con validaciones del lado
 del cliente. La integración con un servicio de
 envío de mensajes está pendiente.
 ## Instalación y ejecución
+## Variables de entorno
+
+Para habilitar las funcionalidades de contacto, crea un
+archivo `.env` en la raíz del proyecto utilizando
+`.env.example` como referencia.
+
+```env
+VITE_WHATSAPP_NUMBER=
+VITE_FORMSPREE_ENDPOINT=
+```
+
+- `VITE_WHATSAPP_NUMBER`: número de WhatsApp con código de país.
+- `VITE_FORMSPREE_ENDPOINT`: URL del formulario de Formspree.
+
+Reinicia el servidor de desarrollo después de configurar
+las variables.
+
+## Formulario de contacto
+
+El formulario cuenta con:
+
+- Validación de datos mediante JavaScript.
+- Envío de solicitudes mediante Formspree.
+- Notificaciones por correo electrónico.
+- Prevención de envíos duplicados.
+- Indicador de estado durante el envío.
+- Manejo de errores de conexión.
+- Mensajes de confirmación y error.
 
 ### 1. Clonar el repositorio
 

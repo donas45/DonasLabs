@@ -398,3 +398,8 @@ footer p {
 #form-response:empty {
   display: none;
 }
+#contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #6d4ab5;
+}

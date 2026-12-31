@@ -149,11 +149,12 @@ href="https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER}?text=Hola,%20me%20in
   </footer>
 `
 const contactForm = document.querySelector("#contact-form");
+const submitButton = contactForm.querySelector('button[type="submit"]');
 const response = document.querySelector("#form-response");
 const error = document.querySelector("#form-error");
 
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", async function(event) {
   event.preventDefault();
 
   error.textContent = "";
@@ -178,11 +179,33 @@ contactForm.addEventListener("submit", function(event) {
     return;
   }
 
-  console.log("Nombre:", nombre);
-  console.log("Correo:", correo);
-  console.log("Mensaje:", mensaje);
+ const formData = new FormData(contactForm);
 
-  response.textContent = "¡Gracias por contactarnos! Hemos recibido tu solicitud.";
+submitButton.disabled = true;
+submitButton.textContent = "Enviando mensaje...";
 
-  contactForm.reset();
+try {
+  const result = await fetch(
+    import.meta.env.VITE_FORMSPREE_ENDPOINT,
+    {
+      method: "POST",
+      body: formData,
+      headers: {
+        Accept: "application/json"
+      }
+    }
+  );
+
+  if (result.ok) {
+    response.textContent = "¡Gracias por contactarnos! Hemos recibido tu solicitud.";
+    contactForm.reset();
+  } else {
+    error.textContent = "No se pudo enviar el mensaje. Inténtalo nuevamente.";
+  }
+} catch {
+  error.textContent = "Error de conexión. Inténtalo más tarde.";
+} finally {
+  submitButton.disabled = false;
+  submitButton.textContent = "Enviar mensaje →";
+}
 });
