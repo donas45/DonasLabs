@@ -1,6 +1,7 @@
 
 import './style.css'
-
+import logoDonasLabs from "./assets/logo-donaslabs.webp";
+import proyectoDonasLabs from "./assets/proyecto-donaslabs.png";
 document.querySelector('#app').innerHTML = `
   <header class="navbar">
     <a href="#" class="logo">Donas<span>Labs.</span>
@@ -8,6 +9,7 @@ document.querySelector('#app').innerHTML = `
     <nav>
       <a href="#inicio">Inicio</a>
       <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
       <a href="#nosotros">Nosotros</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -45,7 +47,11 @@ document.querySelector('#app').innerHTML = `
         <div class="glow"></div>
         <div class="visual-card">
           <span class="card-label">NUEVA GENERACIÓN DIGITAL</span>
-          <div class="visual-symbol">N.</div>
+          <img
+  src="${logoDonasLabs}"
+  alt="Logotipo de DonasLabs"
+  class="hero-logo"
+/>
           <div class="visual-footer">
             <span>CREATIVIDAD</span>
             <span>TECNOLOGÍA</span>
@@ -57,31 +63,63 @@ document.querySelector('#app').innerHTML = `
 
     <section class="services" id="servicios">
       <div class="section-heading">
-        <span class="eyebrow">LO QUE HACEMOS</span>
-        <h2>Soluciones para crecer.</h2>
-        <p>Convertimos necesidades empresariales en herramientas digitales.</p>
+       <span class="eyebrow">NUESTROS SERVICIOS</span>
+<h2>Soluciones digitales para negocios reales.</h2>
+<p>Diseñamos y desarrollamos herramientas digitales que ayudan a tu negocio a crecer, conectar con sus clientes y optimizar sus procesos.</p>
       </div>
 
       <div class="service-grid">
         <article class="service-card">
-          <span class="service-number">01</span>
-          <h3>Diseño web</h3>
-          <p>Páginas modernas, atractivas y adaptadas a cualquier dispositivo.</p>
-        </article>
+  <span class="service-number">01</span>
+  <h3>Desarrollo web</h3>
+  <p>Creamos páginas web profesionales, landing pages y sitios corporativos que fortalecen tu presencia digital y conectan con tus clientes.</p>
+</article>
 
         <article class="service-card">
-          <span class="service-number">02</span>
-          <h3>Desarrollo de software</h3>
-          <p>Sistemas digitales diseñados para optimizar los procesos de tu negocio.</p>
-        </article>
+  <span class="service-number">02</span>
+  <h3>Catálogos digitales</h3>
+  <p>Lleva tus productos al mundo digital con catálogos personalizados y sistemas de solicitud de pedidos adaptados a tu negocio.</p>
+</article>
 
         <article class="service-card">
-          <span class="service-number">03</span>
-          <h3>Automatización</h3>
-          <p>Reducimos tareas repetitivas para que puedas concentrarte en crecer.</p>
-        </article>
+  <span class="service-number">03</span>
+  <h3>Software y automatización</h3>
+  <p>Desarrollamos herramientas digitales personalizadas para simplificar tareas y mejorar los procesos de tu negocio.</p>
+</article>
       </div>
     </section>
+
+    <section class="portfolio" id="proyectos">
+  <div class="section-heading">
+    <span class="eyebrow">NUESTRO TRABAJO</span>
+    <h2>Ideas convertidas en realidad.</h2>
+    <p>Explora nuestros proyectos y descubre cómo aplicamos la tecnología para crear soluciones digitales.</p>
+  </div>
+  <div class="portfolio-grid">
+  <article class="project-card">
+  <img
+  src="${proyectoDonasLabs}"
+  alt="Vista previa del sitio web DonasLabs"
+  class="project-image"
+  loading="lazy"
+/>
+<div class="project-content">
+    <span class="project-category">DESARROLLO WEB</span>
+    <h3>DonasLabs</h3>
+    <p>Sitio corporativo desarrollado para presentar nuestros servicios digitales y facilitar la captación de clientes.</p>
+
+    <div class="project-tech">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Vite</span>
+    </div>
+
+    <span class="project-status">Proyecto propio</span>
+    </div>
+  </article>
+</div>
+</section>
 
     <section class="about" id="nosotros">
       <span class="eyebrow">NUESTRA FILOSOFÍA</span>
@@ -124,7 +162,15 @@ document.querySelector('#app').innerHTML = `
     required
     ></textarea>
 </div>
-
+<p class="form-privacy">
+  Consulta nuestro
+  <a href="./privacidad.html"
+     target="_blank"
+     rel="noopener noreferrer">
+    aviso de privacidad
+  </a>
+  para conocer cómo tratamos tus datos personales.
+</p>
 <button type="submit" class="primary-button">
   Enviar mensaje →
 </button>
@@ -146,6 +192,9 @@ href="https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER}?text=Hola,%20me%20in
   <footer>
     <a href="#" class="logo">Donas<span>Labs.</span></a>
     <p>© 2026 DonasLabs. Todos los derechos reservados.</p>
+    <a href="./privacidad.html" class="footer-privacy">
+  Aviso de privacidad
+</a>
   </footer>
 `
 const contactForm = document.querySelector("#contact-form");
